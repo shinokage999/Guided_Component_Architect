@@ -1,0 +1,35 @@
+# Environment variables
+.env
+
+# Virtual environment folders
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Mac / Windows system files
+.DS_Store
+Thumbs.db
+
+# IDE folders
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Pytest cache (if used later)
+.pytest_cache/
+
+# Mypy cache (if used later)
+.mypy_cache/
+
+# Coverage reports (if added later)
+.coverage
+htmlcov/

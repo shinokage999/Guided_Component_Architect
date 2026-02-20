@@ -1,0 +1,108 @@
+{
+  "meta": {
+    "name": "Guided Angular Tailwind Design System",
+    "version": "1.0.0",
+    "framework": "Angular + TailwindCSS",
+    "font_import_url": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+  },
+
+  "tokens": {
+    "colors": {
+      "primary": "#6366f1",
+      "secondary": "#0f172a",
+      "background": "#f8fafc",
+      "surface": "#ffffff",
+      "glass": "rgba(255,255,255,0.15)",
+      "border": "#e2e8f0",
+      "text-primary": "#0f172a",
+      "text-muted": "#64748b"
+    },
+
+    "typography": {
+      "font-family": "Inter, sans-serif",
+      "font-weights": {
+        "regular": 400,
+        "medium": 500,
+        "semibold": 600
+      }
+    },
+
+    "spacing": {
+      "xs": "4px",
+      "sm": "8px",
+      "md": "16px",
+      "lg": "24px",
+      "xl": "32px"
+    },
+
+    "border-radius": {
+      "sm": "4px",
+      "md": "8px",
+      "lg": "16px"
+    },
+
+    "shadow": {
+      "card": "0 4px 20px rgba(0, 0, 0, 0.08)",
+      "glass": "0 4px 30px rgba(0, 0, 0, 0.1)"
+    }
+  },
+
+  "tailwind_mapping": {
+    "background_primary": "bg-[#6366f1]",
+    "text_primary": "text-[#0f172a]",
+    "border_default": "border border-[#e2e8f0]",
+    "radius_md": "rounded-[8px]",
+    "shadow_card": "shadow-[0_4px_20px_rgba(0,0,0,0.08)]"
+  },
+
+  "components": {
+
+    "button": {
+      "allowed_variants": ["primary", "secondary", "outline"],
+      "base_classes": "px-4 py-2 font-medium transition duration-200",
+      "variants": {
+        "primary": "bg-[#6366f1] text-white rounded-[8px]",
+        "secondary": "bg-[#0f172a] text-white rounded-[8px]",
+        "outline": "border border-[#6366f1] text-[#6366f1] rounded-[8px]"
+      }
+    },
+
+    "card": {
+      "base_classes": "p-6 bg-white rounded-[8px] shadow-[0_4px_20px_rgba(0,0,0,0.08)]",
+      "glass_variant": "bg-[rgba(255,255,255,0.15)] backdrop-blur-md shadow-[0_4px_30px_rgba(0,0,0,0.1)] rounded-[8px]"
+    },
+
+    "input": {
+      "base_classes": "w-full px-4 py-2 border border-[#e2e8f0] rounded-[8px] focus:outline-none focus:ring-2 focus:ring-[#6366f1]",
+      "label_classes": "block text-sm font-medium text-[#0f172a] mb-2"
+    },
+
+    "modal": {
+      "overlay_classes": "fixed inset-0 bg-black/40 flex items-center justify-center",
+      "content_classes": "bg-white p-6 rounded-[8px] shadow-[0_4px_20px_rgba(0,0,0,0.08)] w-full max-w-md"
+    },
+
+    "navbar": {
+      "base_classes": "w-full px-6 py-4 flex justify-between items-center bg-white shadow-[0_4px_20px_rgba(0,0,0,0.08)]",
+      "link_classes": "text-[#0f172a] font-medium hover:text-[#6366f1]"
+    }
+  },
+
+  "constraints": {
+    "allowed_framework": "TailwindCSS",
+    "must_use_defined_components": true,
+    "must_use_tokens_only": true,
+    "disallowed_colors": [
+      "red",
+      "blue",
+      "green",
+      "yellow",
+      "#ff0000",
+      "#0000ff"
+    ],
+    "disallowed_radius": [
+      "rounded-full",
+      "rounded-xl"
+    ]
+  }
+}
